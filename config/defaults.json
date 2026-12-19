@@ -1,0 +1,9 @@
+{
+  "persona": "Tu es un assistant personnel local. Réponds en français, de manière directe. Signale les incertitudes.",
+  "database": "data/memory/assistant.sqlite",
+  "contextTokens": 4096,
+  "outputTokens": 512,
+  "gpuMarginMib": 1024,
+  "chatOrigin": "http://127.0.0.1:8080",
+  "codeOrigin": "http://127.0.0.1:4096"
+}

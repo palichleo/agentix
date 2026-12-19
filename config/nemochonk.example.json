@@ -1,0 +1,11 @@
+{
+  "server": "F:/Moodix/Conversations/engines/llama.cpp/b13465-cuda-13.5/llama-server.exe",
+  "cudaRuntimeDir": "F:/Moodix/Conversations/engines/llama.cpp/b13368-cuda-13.5",
+  "file": "F:/Moodix/Modeles/LLMs/NemoChonk-Nano-95B-A7B-Heretic-IQ3_XXS.gguf",
+  "mmproj": "F:/Moodix/Modeles/vision/mmproj-NemoChonk-Nano-95B-A7B-Heretic-BF16.gguf",
+  "id": "nemochonk-nano-95b-a7b-iq3-xxs",
+  "preset": "nemochonk-iq3",
+  "contextTokens": 98304,
+  "outputTokens": 4096,
+  "requiredMib": 22100
+}

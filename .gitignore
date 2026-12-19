@@ -1,0 +1,13 @@
+target/
+node_modules/
+dist/
+*.tsbuildinfo
+data/
+*.db
+*.db-*
+*.sqlite*
+*.gguf
+.env*
+*.local.json
+*.log
+coverage/

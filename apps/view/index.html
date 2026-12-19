@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'nonce-view'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentix</title>
+  <style>/*style*/</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="logo" viewBox="0 0 64 64" stroke="none">
+    <defs>
+      <linearGradient id="chip-face" x2=".82" y2="1">
+        <stop stop-color="#e1d6ff"/><stop offset=".14" stop-color="#8070aa"/>
+        <stop offset=".55" stop-color="#494065"/><stop offset=".86" stop-color="#322746"/>
+        <stop offset="1" stop-color="#993cff"/>
+      </linearGradient>
+      <linearGradient id="chip-rim" x2=".45" y2=".85">
+        <stop stop-color="#fcf5ff"/><stop offset=".4" stop-color="#9181bb"/>
+        <stop offset=".68" stop-color="#645489"/><stop offset="1" stop-color="#b746ff"/>
+      </linearGradient>
+      <linearGradient id="chip-pins" x2=".45" y2="1">
+        <stop stop-color="#ded2ff"/><stop offset=".48" stop-color="#8271af"/>
+        <stop offset=".8" stop-color="#655193"/><stop offset="1" stop-color="#bc72ff"/>
+      </linearGradient>
+    </defs>
+    <rect x="1" y="1" width="62" height="62" rx="20" fill="#060510" stroke="#766296" stroke-width="1.25"/>
+    <path d="M23 12V8m9 4V8m9 4V8M23 52v4m9-4v4m9-4v4M12 23H8m4 9H8m4 9H8M52 23h4m-4 9h4m-4 9h4"
+          fill="none" stroke="url(#chip-pins)" stroke-width="4.25" stroke-linecap="round"/>
+    <rect x="16" y="16" width="32" height="32" rx="6" fill="url(#chip-face)" stroke="url(#chip-rim)" stroke-width="2"/>
+    <rect x="23.5" y="23.5" width="17" height="17" rx="3.75" fill="#060510" stroke="url(#chip-rim)" stroke-width="1.25"/>
+  </symbol>
+  <symbol id="panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><path d="m10 3 .6-1h2.8l.8 2.4 2 .9 2.4-1.1 2 2-1.1 2.4.9 2 2.1.7v2.2l-2.1.7-.9 2 1.1 2.4-2 2-2.4-1.1-2 .9-.8 2.1h-2.8l-.8-2.1-2-.9-2.4 1.1-2-2 1.1-2.4-.9-2-2.1-.7v-2.2l2.1-.7.9-2-1.1-2.4 2-2 2.4 1.1 2-.9Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M20.5 11.6c0 5-3.8 8.6-8.8 8.6a10 10 0 0 1-3.5-.7L3 21l1.5-5a9.3 9.3 0 0 1-1.1-4.4C3.4 6.7 7.2 3 12 3s8.5 3.7 8.5 8.6Z"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path d="M2 10v4m5-8v12m5-15v18m5-14v10m5-7v4" stroke-width="2"/></symbol>
+  <symbol id="memory" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm0 4 10 5 10-5M2 16l10 5 10-5"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10m-4.5-17.5 9 5"/></symbol>
+  <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3m6 4h-2m2 6h-2M9 19v3m6-3v3M5 9H2m3 6H2"/></symbol>
+  <symbol id="again" viewBox="0 0 24 24"><path d="M3 11a9 9 0 0 1 16-4l2 3m0-6v6h-6m6 3a9 9 0 0 1-16 4l-2-3m0 6v-6h6"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7" stroke-width="2.2"/></symbol>
+  <symbol id="stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="m4 15 12-12a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L9 20l-6 1zm10-10 5 5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="history" viewBox="0 0 24 24"><path d="M4 10a8.6 8.6 0 1 1 1 7m-1-7h5m-5 0V5m8 2v5l3 2"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m-8 0 1 12a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2l1-12m-6 4v6m3-6v6"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6m-5 0v7l-6 9a1.4 1.4 0 0 0 1.2 2h13.6A1.4 1.4 0 0 0 20 19l-6-9V3M7 15h10"/></symbol>
+</svg>
+<aside>
+  <div class="brand"><svg aria-hidden="true"><use href="#logo"/></svg><span>Agentix</span>
+    <button id="toggle" aria-expanded="true" title="Replier la barre latérale" aria-label="Replier la barre latérale"><svg><use href="#panel"/></svg></button>
+  </div>
+  <button class="new" id="new" title="Nouvelle discussion" aria-label="Nouvelle discussion"><svg><use href="#plus"/></svg><span>Nouvelle discussion</span></button>
+  <h3>Discussions récentes</h3>
+  <div id="recent"></div>
+  <button id="settings" data-page="memory" title="Paramètres · Mémoire" aria-label="Paramètres · Mémoire"><svg><use href="#gear"/></svg><span>Paramètres</span></button>
+</aside>
+<main>
+  <header>
+    <button data-page="chat" id="back" hidden><svg><use href="#back"/></svg>Discussion</button>
+    <div id="workbar" hidden>
+      <span id="workspace-label"></span>
+      <button id="changes" hidden></button>
+      <button id="atelier" aria-pressed="false" title="Modifier une copie avec le modèle sélectionné"><svg><use href="#pen"/></svg>Atelier</button>
+    </div>
+    <details id="devices">
+    <summary title="Mémoire vidéo"><svg><use href="#chip"/></svg>VRAM</summary>
+  <div class="hardware">
+    <div><svg><use href="#chip"/></svg><strong id="gpu">Carte graphique</strong><button id="refresh" title="Actualiser la mémoire vidéo" aria-label="Actualiser la mémoire vidéo"><svg><use href="#again"/></svg></button></div>
+    <p>VRAM <span id="usage">Mesure en cours…</span></p><div class="bar"><i id="fill"></i></div>
+    <div id="secondary" hidden>
+      <p><strong id="gpu2"></strong></p>
+      <p>VRAM <span id="usage2"></span></p><div class="bar"><i id="fill2"></i></div>
+    </div>
+  </div>
+    </details>
+    <button id="work-toggle" aria-controls="work-history" aria-expanded="true" hidden><svg><use href="#panel"/></svg>Activité</button>
+  </header>
+  <section id="home">
+    <div id="welcome">
+      <div class="orbit"><!--orbit--></div>
+      <h1 id="greet">Bonjour</h1>
+      <p id="subtitle">Comment puis-je t’aider aujourd’hui ?</p>
+      <div id="call-controls" hidden>
+        <button id="call" class="primary"><svg><use href="#mic"/></svg><span>Démarrer la conversation</span></button>
+        <button id="preview" hidden><svg><use href="#wave"/></svg>Écouter sans micro</button>
+        <small id="call-help"></small>
+      </div>
+    </div>
+    <div id="transcript" hidden aria-live="polite"></div>
+    <div id="chatlog" hidden><div id="messages"></div><section id="draft-card" hidden></section></div>
+    <section id="work-live" aria-label="Activité de l’Atelier" hidden>
+      <div class="work-pair">
+        <div id="work-message"></div>
+        <div id="work-prompt"></div>
+      </div>
+      <div class="work-stage">
+        <div class="work-head">
+          <strong id="work-file"></strong>
+          <button id="work-return" hidden></button>
+        </div>
+        <div id="work-code" tabindex="0" aria-label="Détail de l’étape"></div>
+        <div class="work-foot"><span id="work-status" role="status"></span><span id="work-count"></span></div>
+      </div>
+    </section>
+    <section id="work-history" aria-label="Chronologie de l’Atelier" hidden>
+      <div class="work-head"><strong>Activité</strong><button id="work-close" title="Replier l’activité" aria-label="Replier l’activité"><svg><use href="#x"/></svg></button></div>
+      <div id="work-list" tabindex="0" aria-label="Actions et raisonnement du modèle local"></div>
+    </section>
+    <div id="compose">
+      <div class="editor">
+        <input id="image-file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+        <div id="attachment" hidden>
+          <img id="thumbnail" alt="Image jointe">
+          <div><strong id="image-name"></strong><small id="image-size"></small></div>
+          <button id="remove-image" title="Retirer l’image" aria-label="Retirer l’image"><svg><use href="#x"/></svg></button>
+        </div>
+        <small id="dictation-status" role="status" hidden></small>
+        <textarea id="prompt" rows="1" maxlength="16000" aria-label="Message" placeholder="Écris ton message…"></textarea>
+        <div class="controls">
+          <button id="attach" title="Joindre une image · Ctrl+V" aria-label="Joindre une image"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m3 17 5-4 4 3 4-5 5 6"/></svg></button>
+          <div id="picker">
+            <button id="model" aria-expanded="false" aria-controls="menu"><span id="model-name">Simulation</span><svg><use href="#down"/></svg></button>
+            <div id="menu" hidden></div>
+          </div>
+          <div id="thinking-picker" hidden>
+            <select id="thinking" aria-label="Mode de réflexion">
+              <option value="instant" title="Réponse directe, sans phase de réflexion dédiée">Instantané</option>
+              <option value="medium" title="Réflexion courte pour les demandes courantes" selected>Médium</option>
+              <option value="high" title="Analyse approfondie pour les problèmes complexes">High</option>
+              <option value="ultra" title="Budget de réflexion maximal pour les projets difficiles">Ultra</option>
+            </select>
+            <svg aria-hidden="true"><use href="#down"/></svg>
+          </div>
+          <button id="speak" title="Ouvrir le mode vocal" aria-label="Ouvrir le mode vocal"><svg><use href="#wave"/></svg></button>
+          <button id="dictate" title="Dicter en français" aria-label="Dicter en français"><svg><use href="#mic"/></svg></button>
+          <button id="submit" class="primary" aria-label="Envoyer" title="Envoyer"><svg><use href="#send"/></svg></button>
+        </div>
+      </div>
+      <div class="readout">
+        <small id="hint"></small>
+        <div id="metrics" hidden>
+          <span id="speed" title="Débit de génération"></span>
+          <span id="context" title="Contexte du dernier appel, entrée et réponse incluses"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="library" hidden>
+    <div class="inner">
+      <div class="title-row"><h2 id="heading"></h2><button class="primary" id="add"><svg><use href="#plus"/></svg>Ajouter une note</button></div>
+      <p id="intro"></p>
+      <div id="list"></div>
+    </div>
+  </section>
+</main>
+<dialog id="review">
+  <div class="title-row"><h2>Atelier</h2><button id="dismiss-review" aria-label="Fermer"><svg><use href="#x"/></svg></button></div>
+  <p id="review-state"></p>
+  <div id="comparison"></div>
+  <details id="report" hidden><summary>Journal de vérification</summary><pre></pre></details>
+  <p id="risk"></p>
+  <p id="review-error" role="alert"></p>
+  <footer>
+    <button id="discard">Abandonner</button>
+    <button id="refine">Continuer à modifier</button>
+    <button id="test-version" class="primary">Tester la copie</button>
+    <button id="try-version">Ouvrir à l’essai</button>
+    <button id="activate" class="primary">Appliquer à la version principale</button>
+  </footer>
+</dialog>
+<dialog id="edit">
+  <form>
+    <h2 id="modal-title"></h2>
+    <div id="fields"><label>Sujet<input id="topic" required maxlength="100" placeholder="Par exemple, langue préférée"></label>
+    <label>Contenu<textarea id="content" required maxlength="4000" rows="4" placeholder="Ce que tu veux que je retienne…"></textarea></label></div>
+    <p id="explain"></p>
+    <footer><button type="button" id="cancel">Annuler</button><button id="confirm" type="submit" class="primary">Enregistrer</button></footer>
+    <div role="alert" id="form-error"></div>
+  </form>
+</dialog>
+<dialog id="confirm-delete">
+  <form>
+    <h2>Supprimer cette discussion ?</h2>
+    <p id="delete-explain"></p>
+    <footer><button type="button" id="delete-cancel">Annuler</button><button type="submit" id="delete-confirm" class="danger"><svg><use href="#trash"/></svg>Supprimer</button></footer>
+    <p role="alert" id="delete-error"></p>
+  </form>
+</dialog>
+<div id="alert" hidden role="alert"><span></span><button aria-label="Fermer"><svg><use href="#x"/></svg></button></div>
+<script type="module" nonce="view">/*view*/</script>
+</body></html>

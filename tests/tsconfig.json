@@ -1,0 +1,39 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist"
+  },
+  "include": [
+    "unit/**/*.ts",
+    "integration/**/*.ts",
+    "fixtures/**/*.ts",
+    "e2e/**/*.ts"
+  ],
+  "references": [
+    {
+      "path": "../packages/core"
+    },
+    {
+      "path": "../packages/transport"
+    },
+    {
+      "path": "../packages/inference"
+    },
+    {
+      "path": "../packages/integrations"
+    },
+    {
+      "path": "../packages/agents"
+    },
+    {
+      "path": "../packages/orchestrator"
+    },
+    {
+      "path": "../packages/native"
+    },
+    {
+      "path": "../apps/cli"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[package]
+name = "assistant-memory"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+assistant-engine = { path = "../engine" }
+rusqlite = { version = "0.44", features = ["bundled", "fallible_uint"] }
+serde.workspace = true
+serde_json.workspace = true
+uuid = { version = "1", features = ["v4"] }
+
+[lints]
+workspace = true

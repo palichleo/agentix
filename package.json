@@ -1,0 +1,34 @@
+{
+  "name": "local-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "build": "cargo build --locked && tsc -b",
+    "check": "node scripts/architecture.mjs && tsc -b",
+    "test": "cargo test --locked && cargo build --locked && npm run check && node --test \"tests/dist/**/*.test.js\"",
+    "start": "node apps/cli/dist/index.js",
+    "local": "node apps/cli/dist/index.js local",
+    "voice": "node apps/cli/dist/index.js voice",
+    "ui": "npm run build && .\\target\\debug\\assistant-desktop.exe",
+    "demo": "npm run build && npm start -- demo"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.4",
+    "typescript": "5.9.3"
+  },
+  "imports": {
+    "#cli/voice": "./apps/cli/dist/voice.js",
+    "#cli/workshop": "./apps/cli/dist/workshop.js",
+    "#core": "./packages/core/dist/index.js",
+    "#transport": "./packages/transport/dist/index.js",
+    "#inference": "./packages/inference/dist/index.js",
+    "#integrations": "./packages/integrations/dist/index.js",
+    "#agents": "./packages/agents/dist/index.js",
+    "#orchestrator": "./packages/orchestrator/dist/index.js",
+    "#native": "./packages/native/dist/index.js"
+  }
+}

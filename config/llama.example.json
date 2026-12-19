@@ -1,0 +1,8 @@
+{
+  "server": "F:/chemin/llama-server.exe",
+  "file": "F:/chemin/modele.gguf",
+  "id": "assistant-9b",
+  "contextTokens": 8192,
+  "outputTokens": 1024,
+  "requiredMib": 8400
+}

@@ -1,0 +1,8 @@
+{
+  "executable": "F:/AI/speech.cpp/speech.exe",
+  "ffmpeg": "C:/ffmpeg/bin/ffmpeg.exe",
+  "file": "F:/Haru-4B-F16.gguf",
+  "liveEnabled": false,
+  "device": "Vulkan0",
+  "maxSeconds": 600
+}

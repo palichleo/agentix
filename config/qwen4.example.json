@@ -1,0 +1,10 @@
+{
+  "server": "F:/Programmation/local-UI/data/engines/llama.cpp/b12977-cuda-13.5/llama-server.exe",
+  "file": "F:/Moodix/Modeles/LLMs/Qwen4-35B-A3B-Abliterated-Q4_K_M.gguf",
+  "id": "qwen4-35b-a3b",
+  "mmproj": "F:/Moodix/Modeles/vision/mmproj-F16.gguf",
+  "preset": "qwen4-opencode",
+  "contextTokens": 65536,
+  "outputTokens": 16384,
+  "requiredMib": 9600
+}
